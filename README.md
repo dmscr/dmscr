@@ -38,7 +38,7 @@ building fast, lightweight, and minimal browser extensions with a focus on clean
 
 
 [![dmscr's github activity graph]([https://workers.dev](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=dmscr&bg_color=0d1117&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true
-))](https://github.com)
+)(https://github.com)
 
 
 
