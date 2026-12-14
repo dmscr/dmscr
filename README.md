@@ -36,6 +36,8 @@ building fast, lightweight, and minimal browser extensions with a focus on clean
 
 ### // contribution activity
 
-[![dmscr's github activity graph](https://workers.dev)](https://github.com/dmscr)
+
+[![dmscr's github activity graph](https://workers.dev)](https://github.com)
+
 
 
