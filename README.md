@@ -1,10 +1,11 @@
+### dMScript Center
+
 <div align="center">
 
 ```text
       _ __  __ ____            _       _   
    __| |  \/  / ___|  ___ _ __(_)_ __ | |_ 
   / _` | |\/| \___ \ / __| '__| | '_ \| __|
-
  | (_| | |  | |___) | (__| |  | | |_) | |_ 
   \__,_|_|  |_|____/ \___|_|  |_| .__/ \__|
 
@@ -20,7 +21,7 @@
 ---
 
 ### `// about`
-Building fast, lightweight, and minimal browser extensions with a focus on clean dark-mode UIs, zero unnecessary permissions, and keyboard-first workflows.
+building fast, lightweight, and minimal browser extensions with a focus on clean dark-mode UIs, zero unnecessary permissions, and keyboard-first workflows.
 
 ### `// tech & tools`
 `JavaScript` • `HTML5` • `CSS3` • `Chrome Extensions (MV3)` • `Linux` • `Git`
