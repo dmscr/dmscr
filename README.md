@@ -1,6 +1,8 @@
-# dMScript Central
+># dMScript Central
 
-<img width="1138" height="406" alt="image" src="https://github.com/user-attachments/assets/d72c427f-5866-4a32-885c-dfc298e714ff" />
+<img width="1365" height="342" alt="image" src="https://github.com/user-attachments/assets/b44f354f-c8bf-4cf9-92cc-3f104cd36655" />
+
+
 
 
 <div align="center">
