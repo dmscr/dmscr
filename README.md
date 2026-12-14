@@ -1,7 +1,5 @@
 # dMScript Central
 
-<br><br>
-
 <div align="center">
 
 ```text
