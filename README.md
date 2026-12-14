@@ -1,4 +1,5 @@
-![Alt text](https://giphy.com/gifs/animatr-anime-animeaesthetic-whisperofheart-gFPxNhzEWdFCCRAqf0)
+![Uploading image.png…]()
+
 
 # dMScript Central
 
