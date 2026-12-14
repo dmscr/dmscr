@@ -32,13 +32,3 @@ building fast, lightweight, and minimal browser extensions with a focus on clean
 | **[Chrome-Web-Store-Shortcut](https://github.com)** | Quick-access Chrome extension to launch the Chrome Web Store in a new tab. | `Productivity & Minimalism` |
 | **[Google-Invert-Colors](https://github.com)** | Instantly inverts all colors across Google Search and Google web apps. | `Dark Mode / UI` |
 | **[Yastrub](https://github.com)** | Compact dark-mode popup bar for searching Google, DuckDuckGo, Brave, or Bing (`Alt+S`). | `Search Flexibility` |
-
-
-### // contribution activity
-
-
-[![dmscr's github activity graph]([https://workers.dev](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=dmscr&bg_color=0d1117&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true
-)(https://github.com)
-
-
-
