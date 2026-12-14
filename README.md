@@ -30,6 +30,6 @@ building fast, lightweight, and minimal browser extensions with a focus on clean
 
 | Project | Description | Focus |
 | :--- | :--- | :--- |
-| **[Chrome-Web-Store-Shortcut](https://github.com)** | Quick-access Chrome extension to launch the Chrome Web Store in a new tab. | `Zero Permissions` |
+| **[Chrome-Web-Store-Shortcut](https://github.com)** | Quick-access Chrome extension to launch the Chrome Web Store in a new tab. | `Productivity & Minimalism` |
 | **[Google-Invert-Colors](https://github.com)** | Instantly inverts all colors across Google Search and Google web apps. | `Dark Mode / UI` |
-| **[Yastrub](https://github.com)** | Compact dark-mode popup bar for searching Google, DuckDuckGo, Brave, or Bing (`Alt+S`). | `Manifest V3` |
+| **[Yastrub](https://github.com)** | Compact dark-mode popup bar for searching Google, DuckDuckGo, Brave, or Bing (`Alt+S`). | `Search Flexibility` |
