@@ -34,7 +34,8 @@ building fast, lightweight, and minimal browser extensions with a focus on clean
 | **[Yastrub](https://github.com)** | Compact dark-mode popup bar for searching Google, DuckDuckGo, Brave, or Bing (`Alt+S`). | `Search Flexibility` |
 
 
-### // contribution graph
+### // contribution activity
 
-![Contribution Graph](https://githubusercontent.com)
+[![dmscr's github activity graph](https://workers.dev)](https://github.com/dmscr)
+
 
