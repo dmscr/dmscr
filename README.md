@@ -27,8 +27,14 @@
 ### `// about`
 building fast, lightweight, and minimal browser extensions with a focus on clean dark-mode UIs, zero unnecessary permissions, and keyboard-first workflows.
 
+<br><br>
+
+
 ### `// tech & tools`
 **[JavaScript | HTML5 | CSS3](https://code.visualstudio.com)** • **[Chrome Extensions (MV3)](https://chromewebstore.google.com)**
+
+<br><br>
+
 
 ### `// featured extensions`
 
@@ -40,9 +46,12 @@ building fast, lightweight, and minimal browser extensions with a focus on clean
 | **[Sharp-Tab](https://github.com/dmscr/Sharp-Tab)** | Aims to refine the Google new tab through minimalism and search engine flexibility (Yastrub). | `Comfort & Flexibility` |
 
 
+<br><br>
+
+
 ### `// upcoming extensions`
 
 | Project | Description | Focus |
 | :--- | :--- | :--- |
-| **[GitHub Remastered](https://github.com/dmscr** | An extension to refine GitHub, from visual themes to internal website functions. | `nil` |
-| **[Sharper-Tab](https://github.com/dmscr** | Aims to refine the Google new tab even more through extremified minimalism and a custom search engine (Yastrub Integral). | `nil` |
+| **[GitHub Remastered](https://github.com/dmscr)** | An extension to refine GitHub, from visual themes to internal website functions. | `nil` |
+| **[Sharper-Tab](https://github.com/dmscr)** | Aims to refine the Google new tab even more through extremified minimalism and a custom search engine (Yastrub Integral). | `nil` |
