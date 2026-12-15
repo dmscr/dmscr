@@ -38,3 +38,11 @@ building fast, lightweight, and minimal browser extensions with a focus on clean
 | **[Google-Invert-Colors](https://github.com/dmscr/Google-Invert-Colors)** | Instantly inverts all colors across Google Search and Google web apps. | `Dark Mode / UI` |
 | **[Yastrub](https://github.com/dmscr/yastrub)** | Compact dark-mode popup bar for searching Google, DuckDuckGo, Brave, or Bing (`Alt+S`). | `Search Flexibility` |
 | **[Sharp-Tab](https://github.com/dmscr/Sharp-Tab)** | Aims to refine the Google new tab through minimalism and search engine flexibility (Yastrub). | `Comfort & Flexibility` |
+
+
+### `// upcoming extensions`
+
+| Project | Description | Focus |
+| :--- | :--- | :--- |
+| **[GitHub Remastered](https://github.com/dmscr** | An extension to refine GitHub, from visual themes to internal website functions. | `nil` |
+| **[Sharper-Tab](https://github.com/dmscr** | Aims to refine the Google new tab even more through extremified minimalism and a custom search engine (Yastrub Integral). | `nil` |
