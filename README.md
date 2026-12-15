@@ -41,7 +41,7 @@ building fast, lightweight, and minimal browser extensions with a focus on clean
 | :--- | :--- | :--- |
 | **[Chrome-Web-Store-Shortcut](https://github.com/dmscr/Chrome-Web-Store-Shortcut)** | Quick-access Chrome extension to launch the Chrome Web Store in a new tab. | `Productivity & Minimalism` |
 | **[Google-Invert-Colors](https://github.com/dmscr/Google-Invert-Colors)** | Instantly inverts all colors across Google Search and Google web apps. | `Dark Mode / UI` |
-| **[Yastrub](https://github.com/dmscr/yastrub)** | Compact dark-mode popup bar for searching Google, DuckDuckGo, Brave, or Bing (`Alt+S`). | `Search Flexibility` |
+| **[Yastrub](https://github.com/dmscr/yastrub)** | Compact dark-mode popup bar for searching Google, DuckDuckGo, Brave, Bing, Ecosia, Startpage, or Mojeek (`Alt+S`). | `Search Flexibility` |
 | **[Sharp-Tab](https://github.com/dmscr/Sharp-Tab)** | Aims to refine the Google new tab through minimalism and search engine flexibility (Yastrub). | `Comfort & Flexibility` |
 | **[Laxtract](https://github.com/dmscr)** | Lets you click any element on a live page (like Chrome's Inspect tool) and automatically strips away bloat—extracting only the relevant HTML structure, computed CSS styles, and parent flex/grid rules—then formats it into a clean, token-efficient markdown prompt copied straight to your clipboard. | `Productivity & Performance` |
 
