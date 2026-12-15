@@ -53,4 +53,4 @@ building fast, lightweight, and minimal browser extensions with a focus on clean
 | Project | Description | Focus |
 | :--- | :--- | :--- |
 | **[GitHub-Remastered](https://github.com/dmscr)** | An extension to refine GitHub, from visual themes to internal website functions. | `nil` |
-| **[Sharper-Tab](https://github.com/dmscr)** | Aims to refine the Google new tab even more through extremified minimalism and a custom search engine (Yastrub Integral). | `nil` |
+| **[Github-Better-Search](https://github.com/dmscr)** | Allows you to search things on GitHub with their respective categories. | `nil` |
