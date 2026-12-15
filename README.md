@@ -52,5 +52,4 @@ building fast, lightweight, and minimal browser extensions with a focus on clean
 
 | Project | Description | Focus |
 | :--- | :--- | :--- |
-| **[GitHub-Remastered](https://github.com/dmscr)** | An extension to refine GitHub, from visual themes to internal website functions. | `nil` |
-| **[Github-Better-Search](https://github.com/dmscr)** | Allows you to search things on GitHub with their respective categories. | `nil` |
+| **[Laxtract](https://github.com/dmscr)** | Lets you click any element on a live page (like Chrome's Inspect tool) and automatically strips away bloat—extracting only the relevant HTML structure, computed CSS styles, and parent flex/grid rules—then formats it into a clean, token-efficient markdown prompt copied straight to your clipboard. | `nil` |
