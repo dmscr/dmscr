@@ -28,7 +28,7 @@
 building fast, lightweight, and minimal browser extensions with a focus on clean dark-mode UIs, zero unnecessary permissions, and keyboard-first workflows.
 
 ### `// tech & tools`
-`JavaScript` • `HTML5` • `CSS3` • `Chrome Extensions (MV3)` • `Linux` • `Git`
+**[JavaScript | HTML5 | CSS3](https://code.visualstudio.com)** • **[Chrome Extensions (MV3)](https://chromewebstore.google.com)**
 
 ### `// featured extensions`
 
