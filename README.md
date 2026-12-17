@@ -44,6 +44,7 @@ building fast, lightweight, and minimal browser extensions with a focus on clean
 | **[Yastrub](https://github.com/dmscr/yastrub)** | Compact dark-mode popup bar for searching Google, DuckDuckGo, Brave, Bing, Ecosia, Startpage, or Mojeek (`Alt+S`). | `Search Flexibility` |
 | **[Sharp-Tab](https://github.com/dmscr/Sharp-Tab)** | Aims to refine the Google new tab through minimalism and search engine flexibility (Yastrub). | `Comfort & Flexibility` |
 | **[Laxtract](https://github.com/dmscr/Laxtract)** | Lets you click any element on a live page (like Chrome's Inspect tool) and automatically strips away bloat—extracting only the relevant HTML structure, computed CSS styles, and parent flex/grid rules—then formats it into a clean, token-efficient markdown prompt copied straight to your clipboard. | `Productivity & Performance` |
+| **[PR-Diff-Minimap](https://GitHub.com/dmscr/PR-Diff-Minimap)** | Adds a VS Code-style colored scrollbar minimap to long GitHub Pull Request pages so you can visually jump directly to massive blocks of red (deletions) or green (additions) without endless scrolling. | `Diff Navigation` |
 
 <br><br>
 
@@ -52,4 +53,4 @@ building fast, lightweight, and minimal browser extensions with a focus on clean
 
 | Project | Description | Focus |
 | :--- | :--- | :--- |
-| **PR-Diff Minimap** | • Adds a VS Code-style colored scrollbar minimap to long GitHub Pull Request pages so you can visually jump directly to massive blocks of red (deletions) or green (additions) without endless scrolling. | `Diff Navigation` |
+| **nil** | nil | `nil` |
