@@ -31,7 +31,7 @@
                                 |_|        
 ```
 
-`chrome tinkering dev` • `extension fanatic` • `manifest v3`
+`Automate` • `and` • `Adapt`
 
 **[dmscript@proton.me](mailto:dmscript@proton.me)**
 
