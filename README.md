@@ -51,6 +51,8 @@ building fast, lightweight, and minimal browser extensions with a focus on clean
 
 ### `// upcoming extensions`
 
-| Project | Description | Focus |
+| Project | Description | Focus | Status |
 | :--- | :--- | :--- |
-| **nil** | nil | `nil` |
+| **nil** | nil | `nil` | *nil* |
+| **nil** | nil | `nil` | *nil* |
+| **nil** | nil | `nil` | *nil* |
