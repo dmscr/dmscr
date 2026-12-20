@@ -1,3 +1,7 @@
+># HIATUS
+
+<br><br>
+
 ># dMScript Central
 
 <img width="1365" height="342" alt="image" src="https://github.com/user-attachments/assets/b44f354f-c8bf-4cf9-92cc-3f104cd36655" />
@@ -24,13 +28,11 @@
 ---
 
 ### `// about`
-building fast, lightweight, and minimal browser extensions with a focus on clean dark-mode UIs, zero unnecessary permissions, and keyboard-first workflows.
+building fast, lightweight, and minimal browser extensions with a focus on clean dark-mode UIs, individual flexibility, zero unnecessary permissions, and keyboard-first workflows.
 
 <br><br>
 
 
-### `// tech & tools`
-**[JavaScript | HTML5 | CSS3](https://code.visualstudio.com)** • **[Chrome Extensions (MV3)](https://chromewebstore.google.com)**
 
 <br><br>
 
