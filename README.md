@@ -12,14 +12,6 @@
 
 <br><br>
 
-<table>
-  <tr>
-    <td>
-      <img src="https://demolab.com" alt="Typing SVG" />
-    </td>
-  </tr>
-</table>
-
 
 <div align="center">
   
