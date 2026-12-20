@@ -53,6 +53,6 @@ building fast, lightweight, and minimal browser extensions with a focus on clean
 
 | Project | Description | Focus | Status |
 | :--- | :--- | :--- | :--- |
-| **nil** | nil | `nil` | *nil* |
-| **nil** | nil | `nil` | *nil* |
-| **nil** | nil | `nil` | *nil* |
+| **GitThemes** | adds themes | `Customization & Fun` | *Shelved* |
+| **Yastrub+** | Yastrub expansion | `Search Flexibility` | *Shelved* |
+| **YastTab** | heavily customizable new tab with Yastrub+ expansion | `Freedom` | *Shelved* |
