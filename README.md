@@ -3,11 +3,12 @@
 <table>
   <tr>
     <td>
-      <h1>ON HIATUS</h1>
+      <h1>----------- ON HIATUS -----------</h1>
     </td>
   </tr>
 </table>
 
+</div>
 
 <br><br>
 
