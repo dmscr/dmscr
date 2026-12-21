@@ -20,8 +20,6 @@ building fast, lightweight, and minimal browser extensions with a focus on clean
 
 
 
-<br><br>
-
 
 ### `// featured extensions`
 
