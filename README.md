@@ -1,10 +1,10 @@
 ># dMScript Central
 
+<div align="center">
+ 
 <img width="1365" height="342" alt="image" src="https://github.com/user-attachments/assets/b44f354f-c8bf-4cf9-92cc-3f104cd36655" />
 
 
-<div align="center">
- 
 
 ```text
       _ __  __ ____            _       _   
