@@ -39,4 +39,4 @@ building fast, lightweight, and minimal browser extensions with a focus on clean
 
 | Project | Description | Focus | Status |
 | :--- | :--- | :--- | :--- |
-| **GitTab** | replaces Google's new tab with a GitHub-styled menu (linked) | `Customization & Utilities` | *Shelved* |
+| **Dashboard** | replaces Google's new tab with a GitHub-based dashboard (linked) | `Customization & Utilities` | *Shelved* |
