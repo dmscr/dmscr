@@ -4,6 +4,7 @@
  
 <img width="1365" height="342" alt="image" src="https://github.com/user-attachments/assets/b44f354f-c8bf-4cf9-92cc-3f104cd36655" />
 
+<img src="https://cleverhack.com/img/clawd.gif" alt="Claude Code Clawd mascot"/><img width="222" height="162" alt="image" src="https://github.com/user-attachments/assets/d738b2e1-7e06-4615-9bc5-a3922250d5b3" />
 
 `Automation` • `Intelligence` • `Computers`
 
